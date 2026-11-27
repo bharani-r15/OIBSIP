@@ -1,4 +1,4 @@
-# Task 1 - Exploratory Data Analysis on Retail Sales Data
+ # Task 1 - Exploratory Data Analysis on Retail Sales Data
 
 ## Objective
 Analyze retail sales data to identify sales trends, customer behavior, and product performance.
